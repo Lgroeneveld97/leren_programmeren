@@ -17,7 +17,7 @@ aantal = 0
 
 for i in range(aantal_menms):
     kleur = random.choice(kleuren)
-    aantal = zak_menms.get(kleur) # 
+    aantal = zak_menms.get(kleur) 
     aantal += 1
     zak_menms.update({kleur : aantal})
 
