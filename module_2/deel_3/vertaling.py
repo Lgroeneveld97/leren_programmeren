@@ -25,6 +25,9 @@ txt = "Vol verwachting traden ze samen het woud binnen, met het zonlicht dat doo
 for woord in mydict:
     txt = txt.replace(woord, mydict[woord])
 
+
+for beginwoord,vertaling in mydict.items():
+    txt = txt.replace(beginwoord, vertaling)
 print("")
 print(txt)
 print("")
